@@ -1,0 +1,3126 @@
+{
+  "scissors": [
+    {
+      "img_path": "training_data/scissors_0_0.jpg",
+      "bbox": {
+        "x_center": 0.590625,
+        "y_center": 0.35104166666666664,
+        "width": 0.215625,
+        "height": 0.3104166666666667,
+        "pixel_bbox": [
+          309,
+          94,
+          447,
+          243
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_1.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_2.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_3.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_4.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_5.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_6.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_7.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_8.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_9.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_10.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_11.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_12.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_13.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_14.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_15.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_16.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_17.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_18.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_19.jpg",
+      "bbox": {
+        "x_center": 0.40937498211860657,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562498807907104,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_0_20.jpg",
+      "bbox": {
+        "x_center": 0.5906250029802322,
+        "y_center": 0.35104168206453323,
+        "width": 0.21562501788139343,
+        "height": 0.31041668355464935
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_0.jpg",
+      "bbox": {
+        "x_center": 0.5921875,
+        "y_center": 0.26875,
+        "width": 0.165625,
+        "height": 0.10833333333333334,
+        "pixel_bbox": [
+          326,
+          103,
+          432,
+          155
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_1.jpg",
+      "bbox": {
+        "x_center": 0.5921875238418579,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_2.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_3.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_4.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_5.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_6.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_7.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_8.jpg",
+      "bbox": {
+        "x_center": 0.5921875238418579,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_9.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_10.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_11.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_12.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_13.jpg",
+      "bbox": {
+        "x_center": 0.5921875238418579,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_14.jpg",
+      "bbox": {
+        "x_center": 0.5921875238418579,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_15.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_16.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_17.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_18.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_19.jpg",
+      "bbox": {
+        "x_center": 0.5921875238418579,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_21_20.jpg",
+      "bbox": {
+        "x_center": 0.4078124761581421,
+        "y_center": 0.26875001192092896,
+        "width": 0.1656249761581421,
+        "height": 0.10833334922790527
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_0.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833333333333336,
+        "width": 0.3921875,
+        "height": 0.30833333333333335,
+        "pixel_bbox": [
+          227,
+          50,
+          478,
+          198
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_1.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_2.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_3.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_4.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_5.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_6.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_7.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_8.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_9.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_10.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_11.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_12.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_13.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_14.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_15.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_16.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_17.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_18.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_19.jpg",
+      "bbox": {
+        "x_center": 0.55078125,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_42_20.jpg",
+      "bbox": {
+        "x_center": 0.44921875,
+        "y_center": 0.25833332538604736,
+        "width": 0.3921874761581421,
+        "height": 0.3083333373069763
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_0.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.20833333333333334,
+        "width": 0.1453125,
+        "height": 0.32916666666666666,
+        "pixel_bbox": [
+          151,
+          21,
+          244,
+          179
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_1.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_2.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_3.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_4.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_5.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_6.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_7.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_8.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_9.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_10.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_11.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_12.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_13.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_14.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_15.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_16.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_17.jpg",
+      "bbox": {
+        "x_center": 0.69140625,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531254768371582,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_18.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_19.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_63_20.jpg",
+      "bbox": {
+        "x_center": 0.30859375,
+        "y_center": 0.2083333283662796,
+        "width": 0.14531248807907104,
+        "height": 0.3291666805744171
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_0.jpg",
+      "bbox": {
+        "x_center": 0.2875,
+        "y_center": 0.30625,
+        "width": 0.16875,
+        "height": 0.12083333333333333,
+        "pixel_bbox": [
+          130,
+          118,
+          238,
+          176
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_1.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_2.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_3.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_4.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_5.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_6.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_7.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_8.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_9.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_10.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_11.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_12.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_13.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_14.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_15.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_16.jpg",
+      "bbox": {
+        "x_center": 0.2874999940395355,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_17.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_18.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_19.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_84_20.jpg",
+      "bbox": {
+        "x_center": 0.7125000059604645,
+        "y_center": 0.3062500059604645,
+        "width": 0.16874998807907104,
+        "height": 0.12083333730697632
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_0.jpg",
+      "bbox": {
+        "x_center": 0.86640625,
+        "y_center": 0.315625,
+        "width": 0.1515625,
+        "height": 0.31875,
+        "pixel_bbox": [
+          506,
+          75,
+          603,
+          228
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_1.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_2.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_3.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_4.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_5.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_6.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_7.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_8.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_9.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_10.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_11.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_12.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_13.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_14.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_15.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_16.jpg",
+      "bbox": {
+        "x_center": 0.866406261920929,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_17.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_18.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_19.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_105_20.jpg",
+      "bbox": {
+        "x_center": 0.13359373807907104,
+        "y_center": 0.31562501937150955,
+        "width": 0.15156245231628418,
+        "height": 0.3187500089406967
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_0.jpg",
+      "bbox": {
+        "x_center": 0.47578125,
+        "y_center": 0.43645833333333334,
+        "width": 0.2734375,
+        "height": 0.5645833333333333,
+        "pixel_bbox": [
+          217,
+          74,
+          392,
+          345
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_1.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_2.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_3.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_4.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_5.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_6.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_7.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_8.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_9.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_10.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_11.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_12.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_13.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_14.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_15.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_16.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_17.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_18.jpg",
+      "bbox": {
+        "x_center": 0.524218738079071,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_19.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_126_20.jpg",
+      "bbox": {
+        "x_center": 0.47578126192092896,
+        "y_center": 0.4364583194255829,
+        "width": 0.2734375,
+        "height": 0.5645833611488342
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_0.jpg",
+      "bbox": {
+        "x_center": 0.2328125,
+        "y_center": 0.12395833333333334,
+        "width": 0.209375,
+        "height": 0.16458333333333333,
+        "pixel_bbox": [
+          82,
+          20,
+          216,
+          99
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_1.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_2.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_3.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_4.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_5.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_6.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_7.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_8.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_9.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_10.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_11.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_12.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_13.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_14.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_15.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_16.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_17.jpg",
+      "bbox": {
+        "x_center": 0.7671875059604645,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937496423721313,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_18.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_19.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    },
+    {
+      "img_path": "training_data/scissors_147_20.jpg",
+      "bbox": {
+        "x_center": 0.23281248658895493,
+        "y_center": 0.12395833805203438,
+        "width": 0.20937497913837433,
+        "height": 0.16458334773778915
+      }
+    }
+  ],
+  "joysticck": [
+    {
+      "img_path": "training_data/joysticck_0_0.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.34791666666666665,
+        "width": 0.3109375,
+        "height": 0.32916666666666666,
+        "pixel_bbox": [
+          228,
+          88,
+          427,
+          246
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_1.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_2.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_3.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_4.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_5.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_6.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_7.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_8.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_9.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_10.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_11.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_12.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_13.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_14.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_15.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_16.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_17.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_18.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_19.jpg",
+      "bbox": {
+        "x_center": 0.48828125,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_0_20.jpg",
+      "bbox": {
+        "x_center": 0.51171875,
+        "y_center": 0.3479166552424431,
+        "width": 0.3109375238418579,
+        "height": 0.3291666656732559
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_0.jpg",
+      "bbox": {
+        "x_center": 0.4109375,
+        "y_center": 0.22916666666666666,
+        "width": 0.23125,
+        "height": 0.4,
+        "pixel_bbox": [
+          189,
+          14,
+          337,
+          206
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_1.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_2.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_3.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_4.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_5.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_6.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_7.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_8.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_9.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_10.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_11.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_12.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_13.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_14.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_15.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_16.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_17.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_18.jpg",
+      "bbox": {
+        "x_center": 0.41093750298023224,
+        "y_center": 0.2291666716337204,
+        "width": 0.23125001788139343,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_19.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_21_20.jpg",
+      "bbox": {
+        "x_center": 0.5890624821186066,
+        "y_center": 0.2291666716337204,
+        "width": 0.23124998807907104,
+        "height": 0.4000000059604645
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_0.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166666666664,
+        "width": 0.1890625,
+        "height": 0.30625,
+        "pixel_bbox": [
+          482,
+          95,
+          603,
+          242
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_1.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_2.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_3.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_4.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_5.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_6.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_7.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_8.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_9.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_10.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_11.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_12.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_13.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_14.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_15.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_16.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_17.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_18.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_19.jpg",
+      "bbox": {
+        "x_center": 0.84765625,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_42_20.jpg",
+      "bbox": {
+        "x_center": 0.15234375,
+        "y_center": 0.35104166716337204,
+        "width": 0.1890624761581421,
+        "height": 0.3062499910593033
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_0.jpg",
+      "bbox": {
+        "x_center": 0.21484375,
+        "y_center": 0.22083333333333333,
+        "width": 0.1703125,
+        "height": 0.3333333333333333,
+        "pixel_bbox": [
+          83,
+          26,
+          192,
+          186
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_1.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_2.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_3.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_4.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_5.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_6.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_7.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_8.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_9.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_10.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_11.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_12.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_13.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_14.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_15.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_16.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_17.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_18.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_19.jpg",
+      "bbox": {
+        "x_center": 0.78515625,
+        "y_center": 0.22083332389593124,
+        "width": 0.1703125238418579,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_63_20.jpg",
+      "bbox": {
+        "x_center": 0.2148437574505806,
+        "y_center": 0.22083332389593124,
+        "width": 0.17031250894069672,
+        "height": 0.3333333283662796
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_0.jpg",
+      "bbox": {
+        "x_center": 0.51640625,
+        "y_center": 0.37395833333333334,
+        "width": 0.4671875,
+        "height": 0.40208333333333335,
+        "pixel_bbox": [
+          181,
+          83,
+          480,
+          276
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_1.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_2.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_3.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_4.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_5.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_6.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_7.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_8.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_9.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_10.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_11.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_12.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_13.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_14.jpg",
+      "bbox": {
+        "x_center": 0.516406238079071,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_15.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_16.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_17.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_18.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_19.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_84_20.jpg",
+      "bbox": {
+        "x_center": 0.48359376192092896,
+        "y_center": 0.3739583194255829,
+        "width": 0.4671875238418579,
+        "height": 0.4020833373069763
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_0.jpg",
+      "bbox": {
+        "x_center": 0.4640625,
+        "y_center": 0.34791666666666665,
+        "width": 0.221875,
+        "height": 0.38333333333333336,
+        "pixel_bbox": [
+          226,
+          75,
+          368,
+          259
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_1.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_2.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_3.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_4.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_5.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_6.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_7.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_8.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_9.jpg",
+      "bbox": {
+        "x_center": 0.5359375178813934,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187501192092896,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_10.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_11.jpg",
+      "bbox": {
+        "x_center": 0.5359375178813934,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187501192092896,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_12.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_13.jpg",
+      "bbox": {
+        "x_center": 0.5359375178813934,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187501192092896,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_14.jpg",
+      "bbox": {
+        "x_center": 0.5359375178813934,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187501192092896,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_15.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_16.jpg",
+      "bbox": {
+        "x_center": 0.5359375178813934,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187501192092896,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_17.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_18.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_19.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_105_20.jpg",
+      "bbox": {
+        "x_center": 0.46406249701976776,
+        "y_center": 0.3479166626930237,
+        "width": 0.22187498211860657,
+        "height": 0.38333332538604736
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_0.jpg",
+      "bbox": {
+        "x_center": 0.57109375,
+        "y_center": 0.26875,
+        "width": 0.2015625,
+        "height": 0.19166666666666668,
+        "pixel_bbox": [
+          301,
+          83,
+          430,
+          175
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_1.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_2.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_3.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_4.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_5.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_6.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_7.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_8.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_9.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_10.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_11.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_12.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_13.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_14.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_15.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_16.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_17.jpg",
+      "bbox": {
+        "x_center": 0.571093738079071,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_18.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_19.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_126_20.jpg",
+      "bbox": {
+        "x_center": 0.42890626192092896,
+        "y_center": 0.26875001192092896,
+        "width": 0.2015625238418579,
+        "height": 0.19166666269302368
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_0.jpg",
+      "bbox": {
+        "x_center": 0.57265625,
+        "y_center": 0.23854166666666668,
+        "width": 0.1859375,
+        "height": 0.21458333333333332,
+        "pixel_bbox": [
+          307,
+          63,
+          426,
+          166
+        ]
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_1.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_2.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_3.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_4.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_5.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_6.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_7.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_8.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_9.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_10.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_11.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_12.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_13.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_14.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_15.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_16.jpg",
+      "bbox": {
+        "x_center": 0.4273437261581421,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_17.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_18.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_19.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    },
+    {
+      "img_path": "training_data/joysticck_147_20.jpg",
+      "bbox": {
+        "x_center": 0.5726562738418579,
+        "y_center": 0.23854166269302368,
+        "width": 0.1859375238418579,
+        "height": 0.21458333730697632
+      }
+    }
+  ]
+}
